@@ -1,0 +1,19 @@
+body {
+  background: linear-gradient(135deg, #8ec5fc 0%, #e0c3fc 100%);
+  font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+  font-weight: 700;
+  color: #222;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+button {
+  border-radius: 8px !important;
+}
